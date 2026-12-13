@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 184" width="860" height="184" role="img" aria-label="GedeOke GitHub pulse: 27 public repositories, 48 contributions in the last 12 months, on GitHub since 2021">
+  <defs>
+    <clipPath id="lang-bar-dark">
+      <rect x="36" y="128" width="788" height="8" rx="4" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="183" rx="10" fill="#11151b" stroke="#262d36" />
+
+  <text x="36" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Public repositories</text>
+  <text x="36" y="72" fill="#f3f1ec" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">27</text>
+
+  <text x="316" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Contributions (12m)</text>
+  <text x="316" y="72" fill="#d97706" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">48</text>
+
+  <text x="596" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">On GitHub since</text>
+  <text x="596" y="72" fill="#f3f1ec" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">2021</text>
+
+  <line x1="36" y1="92" x2="824" y2="92" stroke="#21262d" stroke-width="1" />
+
+  <text x="36" y="114" fill="#8b949e" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Public repo languages (private .NET work excluded)</text>
+
+  <rect x="36" y="128" width="788" height="8" rx="4" fill="#161b22" />
+  <g clip-path="url(#lang-bar-dark)">
+    <rect x="36.00" y="128" width="308.35" height="8" fill="#d97706"><title>Python</title></rect>
+    <rect x="344.35" y="128" width="239.83" height="8" fill="#64748b"><title>Jupyter Notebook</title></rect>
+    <rect x="584.18" y="128" width="137.04" height="8" fill="#94a3b8"><title>JavaScript</title></rect>
+    <rect x="721.22" y="128" width="68.52" height="8" fill="#475569"><title>HTML</title></rect>
+    <rect x="789.74" y="128" width="34.26" height="8" fill="#cbd5e1"><title>TypeScript</title></rect>
+  </g>
+
+  <circle cx="40" cy="156" r="4" fill="#d97706" />
+  <text x="50" y="160" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Python</text>
+  <circle cx="136" cy="156" r="4" fill="#64748b" />
+  <text x="146" y="160" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Jupyter Notebook</text>
+  <circle cx="298" cy="156" r="4" fill="#94a3b8" />
+  <text x="308" y="160" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">JavaScript</text>
+  <circle cx="412" cy="156" r="4" fill="#475569" />
+  <text x="422" y="160" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">HTML</text>
+  <circle cx="508" cy="156" r="4" fill="#cbd5e1" />
+  <text x="518" y="160" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">TypeScript</text>
+</svg>
