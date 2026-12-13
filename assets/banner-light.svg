@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Gede Oke: .NET Backend and Automation, keeping up with Applied AI">
+  <style>
+    .signal-flow {
+      stroke-dasharray: 44 180;
+      animation: conduitTravel 4.2s linear infinite;
+    }
+    .signal-flow-slow {
+      stroke-dasharray: 28 210;
+      animation: conduitTravel 6s linear infinite;
+    }
+    @keyframes conduitTravel {
+      from { stroke-dashoffset: 224; }
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-flow, .signal-flow-slow {
+        animation: none;
+        stroke-dasharray: none;
+      }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="219" rx="10" fill="#faf8f5" stroke="#e2dcd1" />
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M548 56 H634 C658 56 658 86 682 86 H804" stroke="#dfd8cc" stroke-width="1.5" />
+    <path d="M566 110 H814" stroke="#d5cdc0" stroke-width="1.5" />
+    <path d="M548 164 H646 C670 164 670 134 694 134 H804" stroke="#dfd8cc" stroke-width="1.5" />
+
+    <path class="signal-flow" d="M566 110 H814" stroke="#b45309" stroke-width="2.2" />
+    <path class="signal-flow-slow" d="M548 56 H634 C658 56 658 86 682 86 H804" stroke="#d97706" stroke-width="1.5" opacity="0.7" />
+
+    <rect x="590" y="49" width="14" height="14" rx="3" fill="#faf8f5" stroke="#b8afa0" stroke-width="1.5" />
+    <rect x="636" y="103" width="14" height="14" rx="3" fill="#faf8f5" stroke="#b45309" stroke-width="1.75" />
+    <rect x="604" y="157" width="14" height="14" rx="3" fill="#faf8f5" stroke="#b8afa0" stroke-width="1.5" />
+    <rect x="738" y="101" width="18" height="18" rx="4" fill="#f7efe3" stroke="#b45309" stroke-width="1.75" />
+    <circle cx="747" cy="110" r="3.5" fill="#b45309" />
+    <circle cx="804" cy="86" r="3.5" fill="#b8afa0" />
+    <circle cx="814" cy="110" r="4" fill="#b45309" />
+    <circle cx="804" cy="134" r="3.5" fill="#b8afa0" />
+  </g>
+
+  <text x="580" y="192" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">input</text>
+  <text x="638" y="192" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">automate</text>
+  <text x="734" y="192" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">ship</text>
+
+  <text x="44" y="84" fill="#18181b" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1">Gede Oke</text>
+  <text x="44" y="118" fill="#52525b" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">.NET Backend &amp; Automation, keeping up with Applied AI</text>
+
+  <line x1="44" y1="154" x2="508" y2="154" stroke="#e5dfd4" stroke-width="1" />
+  <line x1="44" y1="154" x2="108" y2="154" stroke="#b45309" stroke-width="2" />
+  <text x="44" y="182" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">.NET  /  Automation  /  AI Tooling  /  IBM Certified in AI</text>
+</svg>
