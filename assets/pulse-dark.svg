@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 184" width="860" height="184" role="img" aria-label="GedeOke GitHub pulse: 28 public repositories, 52 contributions in the last 12 months, on GitHub since 2021">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 184" width="860" height="184" role="img" aria-label="GedeOke GitHub pulse: 30 public repositories, 86 contributions in the last 12 months, on GitHub since 2021">
   <defs>
     <clipPath id="lang-bar-dark">
       <rect x="36" y="128" width="788" height="8" rx="4" />
@@ -8,10 +8,10 @@
   <rect x="0.5" y="0.5" width="859" height="183" rx="10" fill="#11151b" stroke="#262d36" />
 
   <text x="36" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Public repositories</text>
-  <text x="36" y="72" fill="#f3f1ec" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">28</text>
+  <text x="36" y="72" fill="#f3f1ec" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">30</text>
 
   <text x="316" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Contributions (12m)</text>
-  <text x="316" y="72" fill="#d97706" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">52</text>
+  <text x="316" y="72" fill="#d97706" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">86</text>
 
   <text x="596" y="40" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">On GitHub since</text>
   <text x="596" y="72" fill="#f3f1ec" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">2021</text>
